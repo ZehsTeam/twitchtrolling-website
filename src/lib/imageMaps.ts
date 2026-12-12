@@ -41,6 +41,7 @@ import Headgrab from '$lib/assets/effects/enemies/Headgrab.png';
 import Oogly from '$lib/assets/effects/enemies/Oogly.png';
 import Loom from '$lib/assets/effects/enemies/Loom.png';
 import CleanupCrew from '$lib/assets/effects/enemies/Cleanup Crew.png';
+import Snatcher from '$lib/assets/effects/enemies/Snatcher.png';
 
 // --- EVENT CARD IMAGES ---
 import RandomEvent from '$lib/assets/effects/random.png';
@@ -104,7 +105,8 @@ export const enemyImageMap: Record<string, string> = {
 	Headgrab: Headgrab,
 	Oogly: Oogly,
 	Loom: Loom,
-	'Cleanup Crew': CleanupCrew
+	'Cleanup Crew': CleanupCrew,
+	Snatcher: Snatcher
 };
 
 export const eventImageMap: Record<string, string> = {
